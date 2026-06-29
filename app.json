@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "GES Capture",
+    "slug": "fotoemail",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "GES Capture necesita acceso a la cámara para tomar fotos.",
+        "NSPhotoLibraryUsageDescription": "GES Capture guarda fotos temporalmente antes de enviarlas.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.umlaut1967.gescapture"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#0F172A"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ],
+      "package": "com.umlaut1967.gescapture"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "GES Capture necesita acceso a la cámara para tomar fotos."
+        }
+      ],
+      "expo-audio"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5018f341-ccb7-4214-bf60-001d6277f5ff"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/5018f341-ccb7-4214-bf60-001d6277f5ff"
+    }
+  }
+}
